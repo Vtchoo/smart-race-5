@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Race - Neural Network Cars</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="controls">
+        <button id="startBtn">Start Simulation</button>
+        <button id="nextGenBtn">Next Generation</button>
+        <button id="resetBtn">Reset</button>
+        <div id="stats">
+            <span>Generation: <span id="generation">1</span></span>
+            <span>Best Fitness: <span id="bestFitness">0</span></span>
+            <span>Population: <span id="population">50</span></span>
+        </div>
+    </div>
+    <canvas id="gameCanvas" width="1200" height="800"></canvas>
+    
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
